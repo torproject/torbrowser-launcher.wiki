@@ -2,4 +2,4 @@ torbrowser-launcher has had frequent and debilitating bugs with it's update func
 
 To work around this issue you should use the following command to automatically launch the last installed version of the tor browser bundle which was installed by torbrowser-launcher BEFORE initiating the usual update/launch procedure:
 
-`/home/user/.local/share/torbrowser/tbb/*/tor-browser_en-US/start-tor-browser -allow-remote && /usr/bin/torbrowser-launcher -allow-remote about:tor `
+`$HOME/.local/share/torbrowser/tbb/*/tor-browser_en-US/start-tor-browser -allow-remote about:tor && /usr/bin/torbrowser-launcher about:tor `
